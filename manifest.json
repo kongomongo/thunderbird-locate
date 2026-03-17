@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "PX Locate Message",
+  "version": "1.1",
+  "description": "Locates the real folder of any message and switches to it (works great from Unread/Search folders).",
+  "permissions": [
+    "menus",
+    "messagesRead",
+    "accountsRead"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "px-locate-message@ParadoX",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "collectsData": false,
+        "transmission": []
+      }
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "Locate",
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png"
+    }
+  }
+}
